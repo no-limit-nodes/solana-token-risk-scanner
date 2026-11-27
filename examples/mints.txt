@@ -1,0 +1,5 @@
+# One mint address per line. Text after # is ignored.
+EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v   # USDC: mint and freeze authority kept by the issuer
+DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263   # BONK: authorities revoked, metadata mutable
+JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN   # JUP
+2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo   # PYUSD: Token-2022 with permanent delegate
